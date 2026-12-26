@@ -61,7 +61,7 @@ def find_available_quiz(quiz_type, driver_ans, uid):
 def answer_question(quiz_type, cookies, scores, score_all, quiz_xpath, category_xpath, uid=None, driver_default=None):
     quiz_zh_CN = {"daily": "每日", "weekly": "每周", "zhuanxiang": "专项"}
     if(quiz_type not in ["daily", "weekly", "zhuanxiang"]):
-        print("quiz_type 错误。收到的quiz_type："+quiz_type)
+        print("答题类型错误。收到的答题类型："+quiz_type)
         exit(0)
     if uid is None:
         uid = user.get_userId(cookies)
@@ -124,7 +124,7 @@ def answer_question(quiz_type, cookies, scores, score_all, quiz_xpath, category_
                         try:
                             driver_ans.quit()
                         except Exception as e:
-                            print('driver_ans 在 answer_question 退出时出了一点小问题...')
+                            print('答题驱动退出时出了一点小问题...')
                     else:
                         pass  # 其他函数传入函数的driver，不自动退出
             while scores[quiz_type] < score_all:
@@ -509,7 +509,7 @@ def answer_question(quiz_type, cookies, scores, score_all, quiz_xpath, category_
             try:
                 driver_ans.quit()
             except Exception as e:
-                print('driver_ans 在 answer_question 退出时出了一点小问题...')
+                print('答题驱动退出时出了一点小问题...')
         else:
             pass  # 其他函数传入函数的driver，不自动退出
     else:

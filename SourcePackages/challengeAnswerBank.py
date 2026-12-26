@@ -46,7 +46,7 @@ class DbTool:
 			count = self.db.total_changes
 			self.db.commit()
 		except Exception as e:
-			print('Exception:', e)
+			print('异常：', e)
 			return False
 		if count > 0:
 			return True
@@ -97,12 +97,12 @@ if __name__ == '__main__':
 	count = 0
 	while True:
 		count = count + 1
-		question = input("开始第{}次挑战答题，请输入题目(输入`exit`退出答题)：".format(count))
-		if question == 'exit':
+		question = input("开始第{}次挑战答题，请输入题目(输入`exit`或`退出`结束答题)：".format(count))
+		if question == 'exit' or question == '退出':
 			break
 		data = search(keyword = question)
 		print(color.yellow("共查询到{}条数据如下：".format(data['total'])))
 		for i in range(len(data['rows'])):
-			print("Question{}：{}\nAnswer：{}\n".format(i+1, data['rows'][i]['question'], color.green(data['rows'][i]['answer'])))
+			print("题目{}：{}\n答案：{}\n".format(i+1, data['rows'][i]['question'], color.green(data['rows'][i]['answer'])))
 
 

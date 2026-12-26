@@ -90,7 +90,7 @@ def login(chat_id=None):
             WebMessage).filter_by(text=code_url).first()
     except Exception as e:
         print(str(e))
-        print("web数据库添加失败")
+        print("网页数据库添加失败")
         web_db.session.rollback()
 
     secret = ""
@@ -137,7 +137,7 @@ class title_of_login:
             is_title1 = bool(EC.title_is(u'我的学习')(driver))
             is_title2 = bool(EC.title_is(u'系统维护中')(driver))
         except Exception as e:
-            print("chrome 开启失败。" + str(e))
+            print("浏览器开启失败。" + str(e))
             exit()
         if is_title1 or is_title2:
             return True

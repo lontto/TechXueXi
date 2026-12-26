@@ -18,7 +18,7 @@ def get_article_links():
         return links
     except:
         print("=" * 60)
-        print("get_article_links获取失败")
+        print("获取文章链接失败")
         print("=" * 60)
         raise
 
@@ -44,6 +44,6 @@ def get_video_links():
         return link
     except:
         print("=" * 60)
-        print("get_video_links获取失败")
+        print("获取视频链接失败")
         print("=" * 60)
         raise

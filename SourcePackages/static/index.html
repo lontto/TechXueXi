@@ -1,7 +1,8 @@
 <!DOCTYPE html>
+<html lang="zh-CN">
 <head>
     <meta charset=utf-8>
-    <title>科技强国-WEB控制台</title>
+    <title>科技强国-网页控制台</title>
     <!--<meta name="viewport"  content="width=device-width,initial-scale=1.0">-->
     <meta name=”viewport” content=”width=device-width, initial-scale=1.0, minimum-scale=0.5, maximum-scale=2.0, user-scalable=yes” />
     <meta name=keywords content="强国通,科技强国,答题,docker,开源,外挂,学习强国,xuexiqiangguo,TechXueXi,懒人刷分工具,自动学习,技术强国,xxqg">
@@ -614,7 +615,13 @@
 <body>
     <!--弹窗js-->
     <script>
-        swal('提醒:只运行视频,文章,每日,每周,专项', '注意事项\n\n服务器配置有限,账号请一个一个运行\n由于是个人出资租的服务器\n所以随时会跑路,请珍惜使用\n有问题请反馈邮箱:1902180066@qq.com\n\n使用步骤\n\n第一步点击添加用户\n之后手机访问的兄弟点击弹出的登陆按钮\n电脑访问的兄弟打开手机扫描二维码\n最后等待用户名称UID出现\n最后点击UID即可自动学习', 'success'); function AddFavorite(title, url) {
+        swal({
+            title: '提醒:只运行视频,文章,每日,每周,专项',
+            text: '注意事项\n\n服务器配置有限,账号请一个一个运行\n由于是个人出资租的服务器\n所以随时会跑路,请珍惜使用\n有问题请反馈邮箱:1902180066@qq.com\n\n使用步骤\n\n第一步点击添加用户\n之后手机访问的兄弟点击弹出的登陆按钮\n电脑访问的兄弟打开手机扫描二维码\n最后等待用户编号出现\n最后点击用户编号即可自动学习',
+            icon: 'success',
+            button: '确定',
+            confirmButtonText: '确定'
+        }); function AddFavorite(title, url) {
             try {
                 window.external.addFavorite(url, title);
             }
@@ -660,9 +667,9 @@
                                 <br />
                                 <span>✅登录成功以后✅</span>
                                 <br />
-                                <span>⬇️点UID开始学习⬇️</span>
+                                <span>⬇️点用户编号开始学习⬇️</span>
                                 <!-- <br />
-                            手机用户请点击最新的链接，跳转APP登录，电脑点了没有用
+                            手机用户请点击最新的链接，跳转应用登录，电脑点了没有用
                             <br />
                             电脑用户请打开学习强国软件，扫一扫登录，其他软件扫了没有用 -->
                             </td>
@@ -675,7 +682,7 @@
                                 <br />
                                 <span>👇登录成功以后👇</span>
                                 <br />
-                                <span>↙️点UID开始学习↙️</span>
+                                <span>↙️点用户编号开始学习↙️</span>
                             </td>
                         </tr>
                         <tr>
@@ -730,7 +737,7 @@
                         <td>
                             点击按钮开始学习所有
                             <br>
-                            您最好点击您的UID开始学习
+                            您最好点击您的用户编号开始学习
                         </td>
                         <td>
                             <button onclick="learn_all();">学习全部</button>
@@ -742,11 +749,11 @@
                 <div id="user-status" class='main'>
                     <table>
                         <caption>
-                            <h2> 👇👇👇点击您的UID开始学习❗❗❗</h2>
+                            <h2> 👇👇👇点击您的用户编号开始学习❗❗❗</h2>
                         </caption>
                         <tr>
-                            <th style="max-width: 120px">UID</th>
-                            <th style="min-width: 250px">STATUS</th>
+                            <th style="max-width: 120px">用户编号</th>
+                            <th style="min-width: 250px">状态</th>
                             <th>取消登录</th>
                         </tr>
                     </table>
@@ -758,8 +765,8 @@
                             <h2> 👇👇提示区👇👇</h2>
                         </caption>
                         <tr>
-                            <th style="max-width: 120px">timestamp</th>
-                            <th>tips</th>
+                            <th style="max-width: 120px">时间</th>
+                            <th>提示</th>
                         </tr>
                         <tr>
                             <td>服务器时间</td>
@@ -774,8 +781,8 @@
                             <h3> 点击添加用户就会出现链接,要在手机浏览器点击才会跳转</h3>
                         </caption>
                         <tr>
-                            <th style="max-width: 120px">timestamp</th>
-                            <th>message</th>
+                            <th style="max-width: 120px">时间</th>
+                            <th>消息</th>
                         </tr>
                     </table>
                 </div>
@@ -787,8 +794,8 @@
                             <h3>扫了之后卡住了多试两次</h3>
                         </caption>
                         <tr>
-                            <th style="max-width: 120px">timestamp</th>
-                            <th>qrurl</th>
+                            <th style="max-width: 120px">时间</th>
+                            <th>二维码</th>
                         </tr>
                     </table>
                 </div>
@@ -799,4 +806,4 @@
         </div>
     </div>
 </body>
-</>
+</html>
