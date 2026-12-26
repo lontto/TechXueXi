@@ -66,7 +66,7 @@ def get_score(cookies):
     total_json = requests.get("https://pc-api.xuexi.cn/open/api/score/get", cookies=jar,
                               headers={'Cache-Control': 'no-cache'}).content.decode("utf8")
     if not json.loads(total_json)["data"]:
-        globalvar.pushprint("cookie过期，请重新登录", chat_id)
+        globalvar.pushprint("登录已过期，请重新登录", chat_id)
         if chat_id:
             remove_cookie(chat_id)
         raise

@@ -66,7 +66,7 @@ def start_learn(uid, name):
         # print(msg)
         gl.pushprint(msg, chat_id=uid)
         if gl.pushmode == "6":
-            gl.pushprint("web模式跳过自动获取二维码,请手动点击添加按钮", chat_id=uid)
+            gl.pushprint("网页模式跳过自动获取二维码,请手动点击添加按钮", chat_id=uid)
             print(color.red("【#️⃣】 若直接退出请运行：webserverListener.py"))
             return
         driver_login = Mydriver()

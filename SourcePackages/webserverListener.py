@@ -230,7 +230,7 @@ def list_user():
 @app.route('/api/remove_cookie/<uid>')
 def remove_cookie(uid):
     user_name = user.get_fullname(uid)
-    msg = 'uid: {}  ,username: {} 状态清除成功'.format(uid, user_name)
+    msg = '用户编号: {}  ,用户名: {} 状态清除成功'.format(uid, user_name)
     user.remove_cookie(uid)
     web_log(msg)
     return resp_models_ok(WebMessage(msg))

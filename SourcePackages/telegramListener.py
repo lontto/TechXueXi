@@ -109,7 +109,7 @@ def polling():
     try:
         bot.polling(non_stop=True, timeout=120)
     except Exception as e:
-        print("telegtram listener reconnecting...")
+        print("电报监听正在重新连接...")
     finally: #资源回收
         gc.collect() #资源回收
         polling()
